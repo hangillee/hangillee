@@ -16,7 +16,6 @@
 ### Contact
 * coderoad.io@gmail.com
 * regan@joodra.com
-* [@reganjoodra](https://github.com/reganjoodra)
    
 <!--
 **hangillee/hangillee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
