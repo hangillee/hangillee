@@ -2,7 +2,7 @@
 - Studied Software Engineering at Sungkonghoe University <sup>2019.03 - 2026.02</sup>
 - Completed Woowacourse 6th Backend Program <sup>2024.02 - 2024.11</sup>
 - Software Engineer at FAVEMENT Inc. <sup>2025.07 - 2026.01</sup>
-- Software Engineer at Joodra Inc. <sup>2026.02 - Present</sup>
+- Software Engineer at Joodra Co. Ltd. <sup>2026.02 - Present</sup>
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
